@@ -5,7 +5,7 @@
 
 *Also known as: `bbzer000` · `cyber4ups` · `gobobdev`*
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,androidstudio,arch,cs,cpp,c,figma,git,powershell,robloxstudio,php)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,androidstudio,arch,cs,cpp,c,figma,git,powershell,robloxstudio,php,mysql)](https://skillicons.dev)
 
 </div>
 
